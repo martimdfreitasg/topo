@@ -7,3 +7,5 @@
 ^\.github$
 ^doc$
 ^Meta$
+^LICENSE$
+^\.Rhistory$
