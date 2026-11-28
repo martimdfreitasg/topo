@@ -88,7 +88,8 @@ test_that("topomap and topoplot validate highlights and render without ggplot2 d
   expect_s3_class(p_ov, "ggplot")
 
   expect_no_warning(
-    p_full <- topoplot(fasta_path, metric = "gaps")
+    p_full <- topoplot(fasta_path, metric = "gaps", bootstrap = 100,
+                       boot_threshold = 70)
   )
   expect_s3_class(p_full, "ggplot")
 })
