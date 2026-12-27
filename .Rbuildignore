@@ -9,3 +9,6 @@
 ^Meta$
 ^LICENSE$
 ^\.Rhistory$
+^_pkgdown\.yml$
+^docs$
+^pkgdown$

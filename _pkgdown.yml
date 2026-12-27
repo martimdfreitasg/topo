@@ -1,0 +1,17 @@
+url: https://martimdfreitasg.github.io/topo/
+template:
+  bootstrap: 5
+  light-switch: true
+
+reference:
+  - title: Distance and clustering
+    desc: Compute binary gap/residue distances and extract dynamic clusters.
+    contents:
+      - topodist
+      - topoclust
+  - title: Visualization
+    desc: Plot bootstrapped dendrograms, cluster ribbons, and highlighted alignments.
+    contents:
+      - topodend
+      - topomap
+      - topoplot
