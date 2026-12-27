@@ -5,6 +5,9 @@
 
 <!-- badges: start -->
 
+[![CRAN
+status](https://www.r-pkg.org/badges/version/topo)](https://CRAN.R-project.org/package=topo)
+[![DOI](https://img.shields.io/badge/DOI-10.32614%2FCRAN.package.topo-blue)](https://doi.org/10.32614/CRAN.package.topo)
 <!-- badges: end -->
 
 **Evaluating gap and residue topologies in sequence alignments**
@@ -14,7 +17,7 @@ alignments based on the structural topology of residues and gaps,
 providing concrete, reproducible metrics rather than relying on visual
 inspection alone. It generates publication-ready figures that integrate
 an optionally bootstrapped UPGMA dendrogram, dynamic cluster
-assignments, and an highlighted alignment into a single plot.
+assignments, and a highlighted alignment into a single plot.
 
 ## Scientific Context
 
@@ -53,7 +56,7 @@ domain losses, splice isoforms, or lineage-specific insertion/deletion
 
 Because `topo` relies on the Bioconductor package `ggtree` for
 phylogenetic visualization, install `ggtree` via `BiocManager` before
-installing `topo`.
+installing `topo` from CRAN:
 
 ``` r
 # 1. Install BiocManager if you don't have it
@@ -63,7 +66,13 @@ if (!requireNamespace("BiocManager", quietly = TRUE))
 # 2. Install ggtree from Bioconductor
 BiocManager::install("ggtree")
 
-# 3. Install topo from GitHub
+# 3. Install topo from CRAN
+install.packages("topo")
+```
+
+You can also install the development version from GitHub:
+
+``` r
 # install.packages("devtools")
 devtools::install_github("martimdfreitasg/topo")
 ```
@@ -143,4 +152,4 @@ If you use `topo` in your research, please cite it:
 > de Freitas, M., Stumpo, P., Guerra-Guimarães, L., & Muñoz-Pajares, A.
 > J. (2026). topo: Evaluating Gap and Residue Topologies in Sequence
 > Alignments \[Software\]. *CRAN: Contributed Packages*.
-> <doi:10.32614/cran.package.topo>
+> <https://doi.org/10.32614/CRAN.package.topo>
