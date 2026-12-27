@@ -1,0 +1,9 @@
+pandoc: 3.8.3
+pkgdown: 2.2.1
+pkgdown_sha: ~
+articles:
+  introduction: introduction.html
+last_built: 2026-12-27T18:07Z
+urls:
+  reference: https://martimdfreitasg.github.io/topo/reference
+  article: https://martimdfreitasg.github.io/topo/articles
