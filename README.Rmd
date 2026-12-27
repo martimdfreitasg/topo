@@ -103,4 +103,4 @@ head(cluster_data)
 
 If you use `topo` in your research, please cite it:
 
-> de Freitas, M., Stumpo, P., Guerra-Guimarães, L., Muñoz-Pajares, A. J., & Pinheiro, C. (2026). *topo: Evaluating Gap and Residue Topologies in Sequence Alignments*. R package version 0.1.0. <https://github.com/martimdfreitasg/topo>
+> de Freitas, M., Stumpo, P., Guerra-Guimarães, L., & Muñoz-Pajares, A. J. (2026). topo: Evaluating Gap and Residue Topologies in Sequence Alignments [Software]. *CRAN: Contributed Packages*. doi:10.32614/cran.package.topo
