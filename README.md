@@ -1,13 +1,13 @@
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
-# topo
+# topo <img src="man/figures/logo.svg" align="right" height="139" alt="" />
 
 <!-- badges: start -->
 
 [![CRAN
 status](https://www.r-pkg.org/badges/version/topo)](https://CRAN.R-project.org/package=topo)
-[![DOI](https://img.shields.io/badge/DOI-10.32614%2FCRAN.package.topo-blue)](https://doi.org/10.32614/CRAN.package.topo)
+
 <!-- badges: end -->
 
 **Evaluating gap and residue topologies in sequence alignments**
