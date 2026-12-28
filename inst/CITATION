@@ -10,5 +10,6 @@ bibentry(
   ),
   year = "2026",
   note = paste("R package version", meta$Version),
-  url = "https://github.com/martimdfreitasg/topo"
+  url = "https://CRAN.R-project.org/package=topo",
+  doi = "10.32614/CRAN.package.topo"
 )
