@@ -23,13 +23,15 @@ Source:
 
 de Freitas M, Stumpo P, Guerra-Guimarães L, Muñoz-Pajares A, Pinheiro C
 (2026). *topo: Evaluating Gap and Residue Topologies in Sequence
-Alignments*. R package version 0.1.0,
-<https://github.com/martimdfreitasg/topo>.
+Alignments*.
+[doi:10.32614/CRAN.package.topo](https://doi.org/10.32614/CRAN.package.topo).
+R package version 0.1.0, <https://CRAN.R-project.org/package=topo>.
 
     @Manual{,
       title = {{topo}: Evaluating Gap and Residue Topologies in Sequence Alignments},
       author = {Martim {de Freitas} and Pedro Stumpo and Leonor Guerra-Guimarães and Antonio Jesús Muñoz-Pajares and Carla Pinheiro},
       year = {2026},
       note = {R package version 0.1.0},
-      url = {https://github.com/martimdfreitasg/topo},
+      url = {https://CRAN.R-project.org/package=topo},
+      doi = {10.32614/CRAN.package.topo},
     }
